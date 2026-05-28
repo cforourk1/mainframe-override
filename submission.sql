@@ -60,3 +60,26 @@ cforourk@squirrelgirl mainframe-override %
 -- get the message about projec
 
 select * from emptystack_messages where body ilike '%self-driving%';
+
+
+-- get admin credentials
+
+select username, password from emptystack_accounts where username = 'your-boss-99';
+
+
+-- get the project code DczE0v2b
+
+select * from emptystack_projects where code ilike '%taxi%';
+
+
+
+Welcome, your-boss-99.
+Project ID: DczE0v2b
+Initiating project shutdown sequence...
+5...
+4...
+3...
+2...
+1...
+Project shutdown complete.
+cforourk@squirrelgirl mainframe-override % 
